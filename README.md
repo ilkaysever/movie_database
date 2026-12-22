@@ -1,4 +1,4 @@
-# CineMind legal pages
+# CineMind Legal Pages
 
 GitHub Pages for CineMind: AI Movies & TV Shows.
 
